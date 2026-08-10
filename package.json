@@ -1,0 +1,19 @@
+{
+  "name": "trackspend",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "~1.4.4",
+    "debug": "~2.6.9",
+    "ejs": "^6.0.1",
+    "express": "^4.22.2",
+    "express-session": "^1.19.0",
+    "http-errors": "~1.6.3",
+    "morgan": "^1.11.0",
+    "mysql2": "^3.23.2"
+  }
+}
